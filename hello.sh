@@ -1,2 +1,2 @@
 #!/bin/sh
-echo "hello from vulnerable-app on alpine:3.19"
+echo "hello from myapp-test built on Artifactory-hosted alpine:3.19"
